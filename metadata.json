@@ -1,0 +1,6 @@
+{
+  "name": "SellersXpert",
+  "description": "Interactive 3D & high-doodle masterclass platform for Amazon, Flipkart, Myntra, Blinkit, and quick-commerce sellers. High doodle layout, 2s micro-animations, profit calculator, and custom registration forms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
